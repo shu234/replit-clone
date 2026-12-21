@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://gitresume.co/schema/resume.schema.json
+# Docs: https://gitresume.co/docs
+
+personalInfo:
+  name: Your Name
+  title: Your Job Title
+  email: you@example.com
+  location: City, Country
+  links:
+    - label: GitHub
+      url: https://github.com/yourusername
+
+sections:
+  - type: summary
+    content: >-
+      A brief professional summary.
+
+  - type: experience
+    items:
+      - position: Your Role
+        organization: Company Name
+        startDate: "2023-01"
+        description: |
+          - Key achievement or responsibility
+
+  - type: education
+    items:
+      - institution: University Name
+        degree: Your Degree
+        startDate: "2019-09"
+        endDate: "2023-06"
+
+  - type: skills
+    items:
+      - category: Languages
+        items: [JavaScript, TypeScript, Python]
